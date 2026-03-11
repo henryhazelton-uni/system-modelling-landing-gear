@@ -1,0 +1,8 @@
+{
+  "typeCheckingMode": "basic",
+  "venvPath": ".",
+  "venv": ".venv",
+  "reportOperatorIssue": "none",
+  "reportAttributeAccessIssue": "none",
+  "reportArgumentType": "warning"
+}
